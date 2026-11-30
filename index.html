@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Portfolio de Kiné Lame, développeuse junior et diplômée de l’ISM Dakar, en recherche d’un stage en développement web.">
+<title>Kiné Lame — Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script src="portfolio.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#accueil"><span aria-hidden="true">KL</span>Kiné Lame</a>
+    <nav aria-label="Navigation principale">
+      <a href="#realisations">Réalisations</a><a href="#academiques">Projets académiques</a><a href="#a-propos">À propos</a>
+    </nav>
+  </div>
+</header>
+<main id="accueil" class="wrap">
+  <section class="hero" aria-labelledby="nom">
+    <p class="eyebrow"><span aria-hidden="true"></span> Recherche de stage en développement web</p>
+    <h1 id="nom">Kiné Lame</h1>
+    <p class="role">Développeuse junior — Web et développement assisté par IA</p>
+    <p class="degree">Licence en génie logiciel, réseaux et systèmes · ISM Dakar</p>
+    <a class="button primary" href="#realisations">Voir mes réalisations <span aria-hidden="true">↓</span></a>
+  </section>
+  <section class="section" id="realisations" aria-labelledby="titre-web">
+    <div class="section-heading"><h2 id="titre-web">Réalisations web</h2></div>
+    <div id="featured"></div>
+    <div id="web-grid" class="grid web-grid"></div>
+  </section>
+  <section class="section" id="academiques" aria-labelledby="titre-academique">
+    <div class="section-heading"><h2 id="titre-academique">Projets académiques</h2></div>
+    <div id="academic-grid" class="grid academic-grid"></div>
+  </section>
+  <section class="section about" id="a-propos" aria-labelledby="titre-propos">
+    <div>
+      <h2 id="titre-propos">À propos</h2>
+      <p>Diplômée d’une licence en génie logiciel, réseaux et systèmes à l’ISM Dakar, je recherche un stage en développement web.</p>
+      <p>J’utilise des assistants de code pour prototyper, comprendre et adapter le code. Je relis et teste le code que j’intègre.</p>
+      <a class="button" href="https://github.com/kinnnisss" target="_blank" rel="noopener noreferrer">Voir mon GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+    <dl>
+      <dt>Pratiqués en projet</dt><dd>Java · Flutter</dd>
+      <dt>Notions</dt><dd>JavaScript · TypeScript · React · Next.js</dd>
+    </dl>
+  </section>
+</main>
+<footer class="wrap footer"><span>Kiné Lame · Portfolio</span><button class="edit-link" id="open-editor" type="button">Personnaliser l’aperçu</button></footer>
+<dialog id="editor" aria-labelledby="editor-title">
+  <form id="draft-form">
+    <div class="editor-heading"><h2 id="editor-title">Personnaliser l’aperçu</h2><button class="edit-link" id="close-editor" type="button">Fermer</button></div>
+    <p class="muted">Tes modifications sont conservées dans ce navigateur.</p>
+    <label for="feature-select">Réalisation web en vedette</label>
+    <select id="feature-select" name="featured"></select>
+    <div id="editor-fields"></div>
+    <p id="save-status" role="status"></p>
+    <button class="button primary" type="submit">Enregistrer l’aperçu</button>
+  </form>
+</dialog>
+</body>
+</html>
